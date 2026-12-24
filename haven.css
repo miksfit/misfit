@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+/* BACKGROUND */
+#google{
+  background: transparent; 
+  padding: 5px; 
+  border: 1px solid grey; 
+  border-radius: 15px;
+}
+
+#hs-grid{
+  display: flex; 
+  flew-wrap: wrap; 
+  flex-direction: row; 
+  gap: 10px; 
+  align-items: stretch; 
+  border: 1px solid black;
+}
+
+/* TEXTE */
+
+hs{
+  font-size: 20px; 
+  color: grey; 
+  font-family: Google Sans; 
+  margin-left: 5px;
+}
+
+hsd{
+  font-size: 10px; 
+  color: grey; 
+  font-family: Arial; 
+  margin-left: 5px;
+}
+
+/* ELEMENTS */
+
+.hs-img{
+  margin-left: 5px; 
+  display: auto; 
+  height: 150px; 
+  width: auto; 
+  border-radius: 15%;
+}
