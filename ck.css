@@ -1,0 +1,225 @@
+@font-face {
+    font-family: "ys";
+    src: url("../src/font/YoungSerif-scclxx/YoungSerif/webfonts/YoungSerif-BoldItalic.woff2");
+}
+
+@font-face {
+    font-family: "panamera";
+    src: url(../src/font/Panamera-kwr4hl/webfonts/Panamera-Medium.woff2);
+}
+
+@font-face {
+    font-family: "pana-b";
+    src: url(../src/font/Panamera-kwr4hl/webfonts/Panamera-Black.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES */
+
+:root{
+    --color1: #251605; 
+    --color2: #C57B57;
+    --color3: #F1AB86;
+    --color4: #F7DBA7;
+    --color5: #FBFFEB;
+    --title: 30px;
+    --text: 17px;
+    --title-line-height: 45px;
+    --text-line-height: 20px;
+}
+
+/* GLOBAL */
+
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    background: radial-gradient( #C57B57, #F1AB86, #F7DBA7);
+}
+
+main.grabbing{
+    cursor: grabbing;
+}
+
+/* TEXTE */
+
+h1{
+    font-size: var(--title);
+    line-height: var(--title-line-height);
+    color: var(--color2);
+    text-transform: uppercase;
+    font-family: "ys", serif;
+}
+
+h2{
+    font-size: var(--text);
+    line-height: var(--text-line-height);
+    color: var(--color2);
+    font-family: "panamera", sans-serif;
+    text-indent: 15px;
+    text-decoration: underline;
+}
+
+p1{
+    font-size: var(--text);
+    line-height: var(--text-line-height);
+    font-family: "panamera", sans-serif;
+    color: var(--color4);
+}
+
+p2{
+    font-size: var(--text);
+    line-height: var(--text-line-height);
+    font-family: "panamera", sans-serif;
+    color: var(--color1);
+}
+
+em{
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #C57B57, #F1AB86, #F7DBA7 );
+    color: var(--color1);
+    font-family: "pana-b", sans-serif;
+}
+
+/* CLASS */
+
+.pin{
+    height: 45px;
+    width: auto;
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    -webkit-filter: grayscale(100%);
+    filter: grayscale(100%);
+}
+
+/* BLOCKS */
+
+.blocka{
+    position: absolute;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: var(--color1);
+    border: 3px solid var(--color4);
+    box-shadow: 5px 5px 5px var(--color2);
+}
+
+.blockb{
+    position: absolute;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: var(--color4);
+    border: 3px solid var(--color1);
+    box-shadow: 5px 5px 5px var(--color1);
+}
+
+.blockc{
+    position: absolute;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: var(--color5);
+    border: 3px solid var(--color2);
+    box-shadow: 5px 5px 5px var(--color3);
+    width: 350px;
+    bottom: 2%;
+    right: 1%;
+}
+
+.blockd{
+    position: absolute;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: var(--color5);
+    border: 3px solid var(--color1);
+    bottom: 1%;
+    left: 1%;
+}
+
+/* ID */
+
+#bg-text{
+    font-family: "ys";
+    text-align: center;
+    line-height: 150px;
+    font-size: 85px;
+    padding-top: 25vh;
+    padding-bottom: 25vh;
+}
+
+/* PLACEMENT + TAILLES RULES */
+
+#rule1{
+    top: 15%;
+    left: 20%;
+    width: 200px;
+    cursor: grab;
+}
+
+#rule2{
+    top: 25%;
+    left: 45%;
+    width: 350px;
+    cursor: grab;
+}
+
+#rule3{
+    top: 35%;
+    left: 30%;
+    width: 300px;
+    cursor: grab;
+}
+
+#rule4{
+    top: 60%;
+    left: 65%;
+    width: 350px;
+    cursor: grab;
+}
+
+#rule5{
+    top: 35%;
+    left: 55%;
+    width: 250px;
+    cursor: grab;
+}
+
+#rule6{
+    top: 25%;
+    left: 25%;
+    width: 225px;
+    cursor: grab;
+}
+
+#rule7{
+    top: 65%;
+    left: 40%;
+    width: 300px;
+    cursor: grab;
+}
+
+#rule8{
+    top: 55%;
+    left: 35%;
+    width: 450px;
+    cursor: grab;
+}
+
+#rule9{
+    top: 7%;
+    left: 70%;
+    width: 200px;
+    cursor: grab;
+}
+
+#rule10{
+    top: 55%;
+    left: 20%;
+    width: 175px;
+    cursor: grab;
+}
